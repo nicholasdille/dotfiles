@@ -5,7 +5,8 @@
   "mcp": {
     "gitlab": {
       "type": "remote",
-      "url": "https://gitlab.com/api/v4/mcp"
+      "url": "https://gitlab.com/api/v4/mcp",
+      "enabled": true
     },
     "github": {
       "type": "local",
@@ -28,7 +29,7 @@
       "type": "local",
       "command": [
         "kubernetes-mcp-server",
-        "--config=$HOME/.config/kubernetes-mcp-server/config.toml"
+        "--config={env:HOME}/.config/kubernetes-mcp-server/config.toml"
       ],
       "enabled": true
     },
@@ -41,7 +42,7 @@
         "serve",
         "read-only=true"
       ],
-      "enabled": true
+      "enabled": false
     }
   }
 }
