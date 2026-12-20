@@ -2,14 +2,11 @@
 starship
 direnv
 mcfly
-navi
-yq
-rclone
-git-credential-oauth
 
 # cloud
 hcloud
 packer
+scw
 
 # containerization
 docker
@@ -26,12 +23,7 @@ kubeswitch
 clusterctl
 cilium
 kind
-k3d
 kubectl-oidc-login
-logcli
-mimirtool
-promql-cli
-promtool
 
 # security
 cosign
@@ -39,9 +31,7 @@ syft
 grype
 trivy
 docker-scout
-vexctl
 age
-passage
 
 # development
 gh
@@ -55,13 +45,7 @@ goreleaser
 jf
 jless
 jq
-jwt
-make
-mkdocs
-nodejs
-presenterm
-rare
-semver
-socat
-xmlstarlet
 yq
+jwt
+mkdocs
+semver

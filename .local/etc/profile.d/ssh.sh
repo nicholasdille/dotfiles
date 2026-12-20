@@ -1,0 +1,1 @@
+export SSH_ASKPASS_REQUIRE=prefer
