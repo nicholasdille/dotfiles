@@ -34,6 +34,15 @@ sudo apt install git
 
 Follow the [official documentation](https://code.visualstudio.com/docs/setup/linux#_debian-and-ubuntu-based-distributions)
 
+```shell
+curl https://packages.microsoft.com/keys/microsoft.asc | gpg --dearmor > microsoft.gpg
+sudo install -o root -g root -m 644 microsoft.gpg /usr/share/keyrings/
+sudo sh -c 'echo "deb [arch=amd64 signed-by=/usr/share/keyrings/microsoft.gpg] https://packages.microsoft.com/repos/code stable main" > /etc/apt/sources.list.d/vscode.list'
+sudo apt install apt-transport-https
+sudo apt update
+sudo apt install code
+```
+
 ### KeePassXC
 
 ```shell
@@ -42,21 +51,15 @@ sudo apt update
 sudo apt install keepassxc
 ```
 
-### Firefox
+### Brave
+
+Follow the [official documentation](https://brave.com/linux/#debian-ubuntu-mint)
 
 ```shell
-sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys A6DCF7707EBC211F
-sudo apt-add-repository "deb http://ppa.launchpad.net/ubuntu-mozilla-security/ppa/ubuntu focal main"
+sudo curl -fsSLo /usr/share/keyrings/brave-browser-archive-keyring.gpg https://brave-browser-apt-release.s3.brave.com/brave-browser-archive-keyring.gpg
+sudo curl -fsSLo /etc/apt/sources.list.d/brave-browser-release.sources https://brave-browser-apt-release.s3.brave.com/brave-browser.sources
 sudo apt update
-sudo apt install firefox
-``` 
-
-Or maybe download directly from `https://download-installer.cdn.mozilla.net/pub/firefox/releases/{version}/linux-x86_64/en-US/firefox-{version}.tar.bz2`
-
-Find latest version:
-
-```shell
-curl -fI 'https://download.mozilla.org/?product=firefox-latest&os=linux64&lang=en-US' | grep -o 'firefox-[0-9.]\+[0-9]
+sudo apt install brave-browser
 ```
 
 ### Cryptomator
