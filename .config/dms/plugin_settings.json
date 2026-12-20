@@ -1,0 +1,59 @@
+{
+  "wallpaperCarousel": {
+    "enabled": false
+  },
+  "dmsLenovoBatterySettings": {
+    "enabled": false
+  },
+  "hueManager": {
+    "enabled": false
+  },
+  "githubInbox": {
+    "enabled": false,
+    "enableNotifications": true
+  },
+  "emojiPicker": {
+    "enabled": true,
+    "defaultAction": "paste",
+    "defaultCategory": "recent"
+  },
+  "dankSoftwareDepot": {
+    "enabled": false
+  },
+  "dankMenu": {
+    "enabled": false
+  },
+  "cast": {
+    "enabled": false
+  },
+  "aiOverviewControl": {
+    "enabled": true,
+    "pillProviders": "openrouter,copilot",
+    "providerSelection": "openrouter,copilot,opencode-console",
+    "pinnedProviders": "openrouter",
+    "barWindowOverrides": "",
+    "pillShowNames": "true",
+    "pillCompact": "false",
+    "showRemainingQuota": "false",
+    "pillTooltip": "true",
+    "pillMode": "custom"
+  },
+  "dankPinentry": {
+    "enabled": false
+  },
+  "screenkey": {
+    "enabled": false
+  },
+  "hyprWorkspaceManager": {
+    "enabled": true
+  },
+  "dankPomodoroTimer": {
+    "enabled": true
+  },
+  "dankGithub": {
+    "enabled": false
+  },
+  "wallpaperBing": {
+    "enabled": true
+  }
+}

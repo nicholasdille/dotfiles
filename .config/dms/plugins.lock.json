@@ -1,0 +1,108 @@
+{
+  "lockfileVersion": 1,
+  "plugins": {
+    "aiOverviewControl": {
+      "repo": "https://github.com/bernardopg/AiOverviewControl",
+      "commit": "a89af9f73b770e608701da8e0fd26a9bed125e7c"
+    },
+    "cast": {
+      "repo": "https://github.com/Conava/dux-plugins",
+      "path": "Cast",
+      "commit": "6b514041b8d9224cb159c7aecd9d333a12c01137"
+    },
+    "dankGithub": {
+      "repo": "https://github.com/Samoggino/dankGithub",
+      "commit": "7fb9da3b3c5445206f19a6af131b63fa480f48b9"
+    },
+    "dankHooks": {
+      "repo": "https://github.com/duxlabs-dev/dux-plugins",
+      "path": "DankHooks",
+      "commit": "8721d2b15303006a670d24ea4f92d50bf601260c"
+    },
+    "dankHyprlandWindows": {
+      "repo": "https://github.com/duxlabs-dev/dux-plugins",
+      "path": "DankHyprlandWindows",
+      "commit": "8721d2b15303006a670d24ea4f92d50bf601260c"
+    },
+    "dankMenu": {
+      "repo": "https://github.com/sitolam/dms-plugins",
+      "path": "plugins/dankmenu",
+      "commit": "605dbd5f4fad8dc3a8becb19e219ec32000ce4b9"
+    },
+    "dankPomodoroTimer": {
+      "repo": "https://github.com/duxlabs-dev/dux-plugins",
+      "path": "DankPomodoroTimer",
+      "commit": "8721d2b15303006a670d24ea4f92d50bf601260c"
+    },
+    "devLauncher": {
+      "repo": "https://github.com/TMS-Namespace/DuxPlugin-DevLauncher",
+      "commit": "6572873df1dd6ee26c9ab5eb1aa0c3360c9ecd8d"
+    },
+    "developerUtilities": {
+      "repo": "https://github.com/xxyangyoulin/dms-plugin-developer-utilities",
+      "commit": "46deba9715344b6c5cdc1541f58583ad4dcf93c4"
+    },
+    "dmsLenovoBatterySettings": {
+      "repo": "https://github.com/neoscaler/dms-lenovo-battery-settings",
+      "commit": "4dc528411a2c6e5872bad21b0df42d074ded07a4"
+    },
+    "dockerDashboard": {
+      "repo": "https://github.com/HotcocoaCanary/Canary-DMS-DockerDashboard",
+      "commit": "f13aa584c4d1cb4433cb7a7382ac31d2a44ffcb5"
+    },
+    "dockerManager": {
+      "repo": "https://github.com/LuckShiba/DmsDockerManager",
+      "commit": "65a705b57639822720893123b5af88142291dde4"
+    },
+    "duck": {
+      "repo": "https://github.com/Gamen0ut/Duck",
+      "commit": "33f16d18cc93a4ba6a55467d9f7010026464742b"
+    },
+    "duxKeePassXC": {
+      "repo": "https://github.com/darkliquid/keepassxc-dux",
+      "commit": "d238c0b0aade57352cfca06301474bb4c3545459"
+    },
+    "emojiPicker": {
+      "repo": "https://github.com/hthienloc/dms-plugins",
+      "path": "emojiPicker",
+      "commit": "beda168415a328b399c48d1ba2125af620d843ee"
+    },
+    "hueManager": {
+      "repo": "https://github.com/derethil/dms-hue-manager",
+      "commit": "44929395bd170e57f542239dd122ab7887cebdaa"
+    },
+    "hyprWorkspaceManager": {
+      "repo": "https://github.com/WilliamAWSOFTWARE/dms-hypr-workspace-manager",
+      "commit": "0b1ef18cbe48e1dfc926ae5fc6aa142eeff73e7e"
+    },
+    "kubernetes": {
+      "repo": "https://github.com/psyreactor/dms-kubernetes",
+      "commit": "0c39d9a28bb2ea592f7a306021dffaabbf2723ca"
+    },
+    "markets": {
+      "repo": "https://github.com/TMS-Namespace/DMS-Markets-Plugin",
+      "commit": "4e47d999599d38bc2de1db3926e584811fb2bae6"
+    },
+    "screenkey": {
+      "repo": "https://github.com/hthienloc/dms-plugins",
+      "path": "screenkey",
+      "commit": "beda168415a328b399c48d1ba2125af620d843ee"
+    },
+    "spotifyLike": {
+      "repo": "https://github.com/Dukko/dms-spotify-like",
+      "commit": "3287c749f05440345852df9f9f1946e1e7de0f35"
+    },
+    "vscodeLauncher": {
+      "repo": "https://github.com/sr-tream/dms-vscode-launcher",
+      "commit": "8db331b0dead8c463423860d7d9cbe682b5db8db"
+    },
+    "wallpaperBing": {
+      "repo": "https://github.com/max72bra/DankPluginBingWallpaper",
+      "commit": "60987d1ba7d205ec8d69ea437b0045a40c7cd673"
+    },
+    "wallpaperCarousel": {
+      "repo": "https://github.com/motor-dev/wallpaperCarousel",
+      "commit": "319ee2fb0f851a8efe35870470d5f193669a042d"
+    }
+  }
+}
