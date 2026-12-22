@@ -112,5 +112,7 @@
     "chat.editor.preferCopilotHarness": false,
     "github.copilot.chat.copilotDebugCommand.enabled": false,
     "github.copilot.chat.tools.viewImage.enabled": false,
-    "window.title": "${dirty}${rootPath}${separator}${appName}"
+    "window.title": "${dirty}${rootPath}${separator}${appName}",
+    "chat.titleBar.openInAgentsWindow.enabled": false,
+    "workbench.layoutControl.enabled": false
 }
