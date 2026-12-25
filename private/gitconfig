@@ -9,3 +9,5 @@
     format = x509
 [gpg "x509"]
     program = gitsign
+[gitsign]
+    credentialCacheMode = system
