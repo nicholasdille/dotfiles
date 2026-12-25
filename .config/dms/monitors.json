@@ -30,6 +30,54 @@
           "hyprland": {}
         }
       }
+    },
+    {
+      "id": "auto_5af6115",
+      "name": "",
+      "outputs": {
+        "eDP-1": {
+          "mode": "1920x1200@60.001",
+          "position": {
+            "x": 9280,
+            "y": 0
+          },
+          "scale": 1.2,
+          "transform": "Normal",
+          "vrr": false,
+          "disabled": false,
+          "hyprland": {}
+        }
+      }
+    },
+    {
+      "id": "auto_5ce659c1",
+      "name": "",
+      "outputs": {
+        "eDP-1": {
+          "mode": "1920x1200@60.001",
+          "position": {
+            "x": 5440,
+            "y": 0
+          },
+          "scale": 1.2,
+          "transform": "Normal",
+          "vrr": false,
+          "disabled": false,
+          "hyprland": {}
+        },
+        "DP-8": {
+          "mode": "3840x1600@59.994",
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "scale": 1,
+          "transform": "Normal",
+          "vrr": false,
+          "disabled": false,
+          "hyprland": {}
+        }
+      }
     }
   ]
 }
